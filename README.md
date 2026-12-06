@@ -107,6 +107,7 @@ The visible commands are shared by Addon World, Addon Server, and the Java plugi
 | `/vcmc:groups leave` | Leave the current group |
 | `/vcmc:groups list` | List available groups |
 | `/vcmc:groups delete [group_or_name]` | Delete a group you own |
+| `/vcmc:sound <1-15>` | Play one of your VCMC app sound effects through your mic; `/vcmc:sound 0` stops it (app 2.3.7+ on Android or Windows) |
 
 ## Administrator Commands
 
